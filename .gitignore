@@ -1,0 +1,12 @@
+# Cadence and simulator outputs
+INCA_libs/
+.simvision/
+.cadence/
+*.log
+*.diag
+*.key
+*.cmd*
+*.enc.dat/
+synthesis_runs/
+innovus_runs/
+gds_exports/
