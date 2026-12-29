@@ -13,12 +13,12 @@ irun -gui -access +rwc -top trained_voice_monitor_tb +incdir+../rtl ../rtl/gru_c
 
 Then enter `run` in the simulator console.
 
-A successful run prints `PASS` messages for the model comparison and monitor checks. The test data files must stay together because they come from the same model run.
+The speech-derived input file `rtl_features.hex` is not included in this public repository. Add that file locally before running the test, and use the matching model and expected-result files from the same run. A successful run prints `PASS` messages for the model comparison and monitor checks.
 
 ## Folders
 
 - `rtl/` — Verilog design files
-- `testdata/` — testbench and matching model and input data
+- `testdata/` — testbench, model weights, biases, and expected results
 - `scripts/` — synthesis and physical design scripts
 
 The test checks one short feature sequence. It does not establish performance for longer streams or physical chip timing, area, or power.
